@@ -24,6 +24,7 @@ public class Standalonetest extends base {
 
 @Test
 public void Submitordertest() throws IOException, InterruptedException {
+		//ABC
 		String productname="ZARA COAT 3";
 		ProductCatlog pc=lp.Loginpage("vishaltawate143@gmail.com","Vishal@123");
 		List<WebElement>Listofitem=pc.Listofitem();
