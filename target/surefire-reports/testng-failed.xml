@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="Vishaltawateacademy.testcomponent.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="Submit order Test(failed)" verbose="0">
+    <classes>
+      <class name="Vishaltawateacademy.test.Submitorder">
+        <methods>
+          <include name="Submitordertest" invocation-numbers="0"/>
+          <include name="launchapplication"/>
+          <include name="orderhistorytest"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- Vishaltawateacademy.test.Submitorder -->
+    </classes>
+  </test> <!-- Submit order Test(failed) -->
+  <test thread-count="5" name="errorhandling(failed)" verbose="0">
+    <classes>
+      <class name="Vishaltawateacademy.test.ErrorValidation">
+        <methods>
+          <include name="launchapplication"/>
+          <include name="teardown"/>
+          <include name="ProductErrorValidation"/>
+          <include name="Submitordertest1"/>
+        </methods>
+      </class> <!-- Vishaltawateacademy.test.ErrorValidation -->
+    </classes>
+  </test> <!-- errorhandling(failed) -->
+</suite> <!-- Failed suite [Suite] -->
